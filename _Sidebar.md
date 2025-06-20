@@ -3,7 +3,7 @@
 아래 링크를 클릭해 각 문서를 확인해주세요.
 
 - [🏠 Home](Home)
-- [🎮 레벨 디자인]
+- [🎮 레벨 디자인](Level-Design)
   - [Stage](Level-Design/Stage)
   - [Tower](Level-Design/Tower)
   - [Skill](Level-Design/Skill)
